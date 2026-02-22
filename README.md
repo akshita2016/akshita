@@ -40,27 +40,6 @@ I love building impactful, scalable projects that solve real-world problems.
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,c,cpp,java,bootstrap,tailwind,git,github,vscode,postman,figma&perline=8" />
 </p>
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=akshita2016&show_icons=true&count_private=true&theme=radical&hide_border=false&title_color=FACC15&icon_color=FACC15&text_color=E2E8F0&bg_color=0D1117" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshita2016&layout=compact&theme=radical&hide_border=false&bg_color=0D1117&title_color=FACC15&text_color=E2E8F0" alt="Top Languages" />
-</p>
-
-
----
-
-
-
-## 🏆 GitHub Trophies
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=akshita2016&theme=darkhub&no-frame=true&margin-w=15&margin-h=15" />
-</p>
 
 ---
 
